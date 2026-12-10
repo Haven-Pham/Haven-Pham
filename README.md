@@ -189,9 +189,9 @@ All 22 certificates, with verification links, are listed on the [portfolio websi
 <!-- LATEST-REPOS:START -->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [**taiwan-semiconductor-supply-chain-bullwhip**](https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip) |  | Jupyter Notebook | 2026-12-09 |
-| [**taiwan-electronics-mrp-control-tower**](https://github.com/Haven-Pham/taiwan-electronics-mrp-control-tower) |  | Jupyter Notebook | 2026-12-09 |
-| [**Learning-Mandarine-Chinese**](https://github.com/Haven-Pham/Learning-Mandarine-Chinese) |  | JavaScript | 2026-12-07 |
+| [**taiwan-semiconductor-supply-chain-bullwhip**](https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip) | Bullwhip, working capital and monthly-revenue early warning across 35 Taiwan chip and electronics firms, from official filings, with an EN/繁中 dashboard. | Jupyter Notebook | 2026-12-09 |
+| [**taiwan-electronics-mrp-control-tower**](https://github.com/Haven-Pham/taiwan-electronics-mrp-control-tower) | MRP, clear-to-build and E&O control tower for a modelled Taiwan electronics plant, driven by real MOEA cycle data, with an EN/繁中 dashboard. | Jupyter Notebook | 2026-12-09 |
+| [**Learning-Mandarine-Chinese**](https://github.com/Haven-Pham/Learning-Mandarine-Chinese) | Browser-only Traditional Chinese study app for TOCFL: spaced review, the 7,517-word TOCFL list, CC-CEDICT lookup and stroke practice. | JavaScript | 2026-12-07 |
 | [**taiwan-trade-supply-chain-analysis**](https://github.com/Haven-Pham/taiwan-trade-supply-chain-analysis) | Taiwan's export boom through a supply chain lens: official trade and port data, with an interactive EN/繁中 dashboard. | Jupyter Notebook | 2026-11-27 |
 | [**Portfolio**](https://github.com/Haven-Pham/Portfolio) | Personal portfolio: supply chain and data analytics projects, research and certificates, in four languages. | JavaScript | 2026-11-07 |
 | [**olist-delivery-analytics-dbt**](https://github.com/Haven-Pham/olist-delivery-analytics-dbt) | A tested dbt and DuckDB warehouse on 100K Olist orders: when late delivery hurts, who causes it, and whether promises can be shorter. | Jupyter Notebook | 2026-11-07 |
