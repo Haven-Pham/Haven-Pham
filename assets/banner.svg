@@ -17,7 +17,7 @@
       <stop offset="1" stop-color="#1D6AE5" stop-opacity="0"/>
     </radialGradient>
     <style>
-      .t { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .t { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
       .mono { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
       .flow { stroke-dasharray: 6 8; animation: dash 1.6s linear infinite; }
       .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
@@ -37,8 +37,8 @@
     <text x="60" y="78" fill="#38BDF8" font-size="15" font-weight="700" letter-spacing="3.5">FROM OPERATIONS TO DATA INSIGHTS</text>
     <text x="58" y="142" fill="#FFFFFF" font-size="54" font-weight="800" letter-spacing="-1.5">Pham Hong Hieu</text>
     <text x="58" y="196" fill="url(#accent)" font-size="38" font-weight="800">Haven · 范鴻孝</text>
-    <text x="60" y="238" fill="#CADBF0" font-size="18" font-weight="500">Supply Chain Analyst  ·  SQL · Python · Power BI  ·  Applied NLP Research</text>
-    <text x="60" y="268" fill="#8BA5C6" font-size="14">Global MBA (GPA 4.00), Yuan Ze University, Taiwan  ·  ex-Hoa Sen Group · Kodai Sangyo · Viet Logistics</text>
+    <text x="60" y="238" fill="#CADBF0" font-size="18" font-weight="500">Supply Chain Analyst  ·  SQL · Python · DuckDB · dbt · Power BI</text>
+    <text x="60" y="268" fill="#8BA5C6" font-size="13">Global MBA (GPA 4.00), Yuan Ze University, Taiwan · ex-Hoa Sen Group · Kodai Sangyo · Viet Logistics</text>
   </g>
 
   <!-- pipeline -->
@@ -68,11 +68,11 @@
 
   <!-- stats strip -->
   <g class="t" transform="translate(770 220)">
-    <text x="0" y="22" fill="#FFFFFF" font-size="24" font-weight="800">8.5M</text>
-    <text x="0" y="42" fill="#8BA5C6" font-size="12">patents analysed</text>
-    <text x="125" y="22" fill="#FFFFFF" font-size="24" font-weight="800">45+</text>
-    <text x="125" y="42" fill="#8BA5C6" font-size="12">GPU experiment runs</text>
-    <text x="265" y="22" fill="#FFFFFF" font-size="24" font-weight="800">22</text>
-    <text x="265" y="42" fill="#8BA5C6" font-size="12">certifications</text>
+    <text x="0" y="22" fill="#FFFFFF" font-size="24" font-weight="800">4</text>
+    <text x="0" y="42" fill="#8BA5C6" font-size="12">live BI dashboards</text>
+    <text x="135" y="22" fill="#FFFFFF" font-size="24" font-weight="800">8.53M</text>
+    <text x="135" y="42" fill="#8BA5C6" font-size="12">patents analysed</text>
+    <text x="275" y="22" fill="#FFFFFF" font-size="24" font-weight="800">22</text>
+    <text x="275" y="42" fill="#8BA5C6" font-size="12">certifications</text>
   </g>
 </svg>

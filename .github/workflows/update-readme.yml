@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/update-readme.js', '.github/workflows/update-readme.yml']
+    paths: ['scripts/update-readme.js', 'tests/**', '.github/workflows/update-readme.yml']
 
 permissions:
   contents: write
@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Run unit tests
+        run: node --test
       - name: Refresh latest repositories
         run: node scripts/update-readme.js
         env:
@@ -31,5 +33,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update latest repositories"
+          git add README.md
+          git commit -m "Update latest repositories"
           git push

@@ -13,7 +13,7 @@
       <stop offset="1" stop-color="#0A1C33"/>
     </linearGradient>
     <style>
-      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
       .h { font-size: 24px; font-weight: 800; fill: #FFFFFF; }
       .p { font-size: 16px; fill: #CADBF0; }
       .k { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
@@ -33,23 +33,23 @@
     <text x="48" y="64" class="h">Supply chain analyst, operations background</text>
     <rect x="48" y="80" width="64" height="4" rx="2" fill="url(#accent)"/>
     <text x="48" y="118" class="p">I spent over two years planning purchases in Oracle ERP, quoting freight and</text>
-    <text x="48" y="142" class="p">preparing export documents. Today I use SQL, Python and Power BI to find where</text>
-    <text x="48" y="166" class="p">supply chains lose time and money, and to put a number on the fix.</text>
+    <text x="48" y="142" class="p">preparing export documents. Today I use SQL, Python, DuckDB and Power BI</text>
+    <text x="48" y="166" class="p">to find where supply chains lose time and money, and put a number on the fix.</text>
 
     <g transform="translate(48 200)">
       <circle cx="9" cy="9" r="9" fill="#1D6AE5"/><path d="M5 9.5 L8 12.5 L13.5 6" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="30" y="14" class="k">Supply chain analytics</text>
-      <text x="30" y="34" class="d">OTIF, lead time, inventory health and supplier scorecards</text>
+      <text x="30" y="34" class="d">MRP, Clear-to-Build, bullwhip, DIO/CCC, OTIF &amp; supplier scorecards</text>
     </g>
     <g transform="translate(48 254)">
       <circle cx="9" cy="9" r="9" fill="#1D6AE5"/><path d="M5 9.5 L8 12.5 L13.5 6" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="30" y="14" class="k">Business intelligence</text>
-      <text x="30" y="34" class="d">SQL, star-schema models, Power BI dashboards and DAX</text>
+      <text x="30" y="14" class="k">Analytics engineering &amp; BI</text>
+      <text x="30" y="34" class="d">DuckDB, dbt, star-schema SQL, Power BI DAX &amp; bilingual dashboards</text>
     </g>
     <g transform="translate(48 308)">
       <circle cx="9" cy="9" r="9" fill="#1D6AE5"/><path d="M5 9.5 L8 12.5 L13.5 6" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
       <text x="30" y="14" class="k">Applied research</text>
-      <text x="30" y="34" class="d">Patent analytics on 8.5M USPTO patents and few-shot NLP experiments</text>
+      <text x="30" y="34" class="d">Patent analytics on 8.53M USPTO patents &amp; few-shot NLP experiments</text>
     </g>
   </g>
 
