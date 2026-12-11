@@ -189,12 +189,12 @@ All 22 certificates, with verification links, are listed on the [portfolio websi
 <!-- LATEST-REPOS:START -->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
+| [**procurement-logistics-control-tower**](https://github.com/Haven-Pham/procurement-logistics-control-tower) · [live](https://haven-pham.github.io/procurement-logistics-control-tower/) | Procurement & logistics control tower on USAID SCMS data: dbt + DuckDB pipeline, LightGBM freight and late-risk models, Power BI (PBIP/TMDL) report, Excel | Python | 2026-12-11 |
 | [**Portfolio**](https://github.com/Haven-Pham/Portfolio) · [live](https://haven-portfolio02.vercel.app/) | Personal portfolio: supply chain and data analytics projects, research and certificates, in four languages. | JavaScript | 2026-12-11 |
 | [**taiwan-electronics-mrp-control-tower**](https://github.com/Haven-Pham/taiwan-electronics-mrp-control-tower) · [live](https://haven-pham.github.io/taiwan-electronics-mrp-control-tower/) | MRP, clear-to-build and E&O control tower for a modelled Taiwan electronics plant, driven by real MOEA cycle data, with an EN/繁中 dashboard. | Jupyter Notebook | 2026-12-11 |
 | [**taiwan-trade-supply-chain-analysis**](https://github.com/Haven-Pham/taiwan-trade-supply-chain-analysis) · [live](https://haven-pham.github.io/taiwan-trade-supply-chain-analysis/) | Taiwan's export boom through a supply chain lens: official trade and port data, with an interactive EN/繁中 dashboard. | Jupyter Notebook | 2026-12-11 |
 | [**taiwan-distribution-network-optimization**](https://github.com/Haven-Pham/taiwan-distribution-network-optimization) · [live](https://haven-pham.github.io/taiwan-distribution-network-optimization/) | Where to put distribution centres in Taiwan: OR-Tools network design and truck routing on real population and road data. | Jupyter Notebook | 2026-12-11 |
 | [**demand-forecasting-inventory-optimization**](https://github.com/Haven-Pham/demand-forecasting-inventory-optimization) | What a better demand forecast is worth: LightGBM vs simple methods on 3,049 Walmart products, measured in stock and lost sales. | Jupyter Notebook | 2026-12-11 |
-| [**taiwan-semiconductor-supply-chain-bullwhip**](https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip) · [live](https://haven-pham.github.io/taiwan-semiconductor-supply-chain-bullwhip/) | Bullwhip, working capital and monthly-revenue early warning across 35 Taiwan chip and electronics firms, from official filings, with an EN/繁中 dashboard. | Jupyter Notebook | 2026-12-11 |
 <!-- LATEST-REPOS:END -->
 
 <br>
