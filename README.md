@@ -76,6 +76,21 @@
 
 <img src="assets/title_projects.svg" width="100%" alt="Featured projects">
 
+<p align="center">
+  <a href="https://github.com/Haven-Pham/taiwan-electronics-mrp-control-tower"><img src="assets/scenes/tile-taiwan-electronics-mrp-control-tower.svg" width="24%" alt="MRP control tower"></a>
+  <a href="https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip"><img src="assets/scenes/tile-taiwan-semiconductor-supply-chain-bullwhip.svg" width="24%" alt="Chip bullwhip"></a>
+  <a href="https://github.com/Haven-Pham/taiwan-distribution-network-optimization"><img src="assets/scenes/tile-taiwan-distribution-network-optimization.svg" width="24%" alt="Taiwan DC network"></a>
+  <a href="https://github.com/Haven-Pham/procurement-logistics-control-tower"><img src="assets/scenes/tile-procurement-logistics-control-tower.svg" width="24%" alt="Procurement and freight"></a>
+  <a href="https://github.com/Haven-Pham/demand-forecasting-inventory-optimization"><img src="assets/scenes/tile-demand-forecasting-inventory-optimization.svg" width="24%" alt="Demand forecast"></a>
+  <a href="https://github.com/Haven-Pham/olist-delivery-analytics-dbt"><img src="assets/scenes/tile-olist-delivery-analytics-dbt.svg" width="24%" alt="Late deliveries"></a>
+  <a href="https://github.com/Haven-Pham/transport-logistics-otif-analytics"><img src="assets/scenes/tile-transport-logistics-otif-analytics.svg" width="24%" alt="Transport OTIF"></a>
+  <a href="https://github.com/Haven-Pham/fnb-supply-chain-analytics"><img src="assets/scenes/tile-fnb-supply-chain-analytics.svg" width="24%" alt="Food supply chain"></a>
+  <a href="https://github.com/Haven-Pham/taiwan-trade-supply-chain-analysis"><img src="assets/scenes/tile-taiwan-trade-supply-chain-analysis.svg" width="24%" alt="Taiwan trade"></a>
+  <a href="https://github.com/Haven-Pham/ecommerce-cohort-retention-analysis"><img src="assets/scenes/tile-ecommerce-cohort-retention-analysis.svg" width="24%" alt="Cohort retention"></a>
+  <a href="https://github.com/Haven-Pham/ProtoSetFit"><img src="assets/scenes/tile-ProtoSetFit.svg" width="24%" alt="Few-shot text AI"></a>
+  <a href="https://github.com/Haven-Pham/Learning-Mandarine-Chinese"><img src="assets/scenes/tile-Learning-Mandarine-Chinese.svg" width="24%" alt="Learn Chinese"></a>
+</p>
+
 | Project | Business result | Stack |
 |---|---|---|
 | [**Taiwan Semiconductor Bullwhip & CCC**](https://github.com/Haven-Pham/taiwan-semiconductor-supply-chain-bullwhip) · [live dashboard](https://haven-pham.github.io/taiwan-semiconductor-supply-chain-bullwhip/) | Official filings for 35 listed firms in 5 tiers: 30 of 33 amplify demand; the 2022–23 inventory swing falls from +97 days in IC design to +18.5 at ODM/EMS (*p* = 0.0003); monthly revenue doubles DIO alert hit rates but is a screen, not a forecast | Python · DuckDB SQL · SciPy · pytest |

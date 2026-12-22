@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="382" viewBox="0 0 400 382" role="img" aria-label="Learn Chinese">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06122a"/><stop offset="1" stop-color="#12345c"/></linearGradient></defs>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;font-weight:700}
+.iso path:not(.line),.iso ellipse{stroke:#081120;stroke-width:.9;stroke-linejoin:round}
+.line{fill:none;stroke-linecap:round}
+.bob{animation:bob 2.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.hop{animation:hop 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+.blink{animation:blink 1.4s steps(2) infinite;animation-delay:var(--d,0s)}
+.spin{animation:spin 5s linear infinite;transform-box:fill-box;transform-origin:center}
+.hand{animation:spin var(--t) linear infinite;transform-origin:0 0}
+.slide{animation:slide var(--t,4s) ease-in-out infinite;animation-delay:var(--d,0s)}
+.arm{animation:arm 2.4s ease-in-out infinite alternate}
+.hoist{animation:hoist 3s ease-in-out infinite alternate}
+.drive{animation:drive 7s cubic-bezier(.5,0,.4,1) infinite}
+.drift{animation:drift 4s ease-in-out infinite;animation-delay:var(--d,0s)}
+.swing{animation:swing 1.5s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.layer{animation:layer 3s ease-in-out infinite alternate}
+.drop{animation:drop 3s cubic-bezier(.5,0,.8,.5) infinite}
+.grow{animation:grow 7s cubic-bezier(.3,1.3,.6,1) infinite;animation-delay:var(--d,0s);transform-box:fill-box;transform-origin:bottom}
+.draw{stroke-dasharray:1;animation:draw 7s ease-out infinite}
+.ring{animation:ring 7s ease-out infinite}
+.play{animation:play 6s linear infinite;transform-origin:16px 0}
+.flow{stroke-dasharray:6 8;animation:flow 1.4s linear infinite;animation-delay:var(--d,0s)}
+@keyframes bob{to{transform:translateY(-8px)}}
+@keyframes hop{30%{transform:translateY(-12px)}60%{transform:none}}
+@keyframes blink{50%{opacity:.2}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes slide{0%,10%{transform:none;opacity:1}75%,92%{transform:translate(var(--x),var(--y));opacity:1}100%{transform:translate(var(--x),var(--y));opacity:0}}
+@keyframes arm{from{transform:translate(-22px,-12px)}to{transform:translate(24px,14px)}}
+@keyframes hoist{from{transform:translateY(-14px)}to{transform:translateY(4px)}}
+@keyframes drive{0%,35%{transform:none}65%,85%{transform:translate(-38px,22px)}100%{transform:none}}
+@keyframes drift{50%{transform:translate(9px,5px)}}
+@keyframes swing{from{transform:translateY(var(--a))}to{transform:translateY(calc(var(--a)*-1))}}
+@keyframes layer{to{transform:translateY(var(--a))}}
+@keyframes drop{0%{transform:translateY(-34px);opacity:0}20%{opacity:1}60%,85%{transform:translateY(16px);opacity:1}100%{transform:translateY(16px);opacity:0}}
+@keyframes grow{0%{transform:scaleY(0)}10%,94%{transform:none}100%{transform:scaleY(0)}}
+@keyframes draw{0%,8%{stroke-dashoffset:1}35%,100%{stroke-dashoffset:0}}
+@keyframes ring{0%{stroke-dasharray:0 1}25%,100%{stroke-dasharray:.72 1}}
+@keyframes play{from{transform:scaleX(0)}}
+@keyframes flow{to{stroke-dashoffset:-28}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="400" height="382" rx="18" fill="url(#bg)"/>
+<g class="iso" transform="translate(200 92)"><path d="M-188.8 105L0 214L0 230L-188.8 121Z" fill="#253e58"/><path d="M188.8 105L0 214L0 230L188.8 121Z" fill="#1d3145"/><path d="M0 -4L188.8 105L0 214L-188.8 105Z" fill="#2c4a69"/><path d="M-131.6 92L-65.8 130L-65.8 142L-131.6 104Z" fill="#c8cdd2"/><path d="M20.8 80L-65.8 130L-65.8 142L20.8 92Z" fill="#9da1a5"/><path d="M-45 42L20.8 80L-65.8 130L-131.6 92Z" fill="#eef4fa"/><path d="M-64.1 131L1.7 169L1.7 181L-64.1 143Z" fill="#c8cdd2"/><path d="M88.3 119L1.7 169L1.7 181L88.3 131Z" fill="#9da1a5"/><path d="M22.5 81L88.3 119L1.7 169L-64.1 131Z" fill="#eef4fa"/><path d="M-47.6 52.2L2.6 81.2L0 82.7L-50.2 53.7Z" fill="#9fb0c3"/><path d="M19.9 91.2L70.1 120.2L67.5 121.7L17.3 92.7Z" fill="#9fb0c3"/><path d="M-59.8 59.2L-17.3 83.7L-19.9 85.2L-62.4 60.7Z" fill="#9fb0c3"/><path d="M7.8 98.2L45.9 120.2L43.3 121.7L5.2 99.7Z" fill="#9fb0c3"/><path d="M-71.9 66.2L-37.2 86.2L-39.8 87.7L-74.5 67.7Z" fill="#9fb0c3"/><path d="M-4.3 105.2L45.9 134.2L43.3 135.7L-6.9 106.7Z" fill="#9fb0c3"/><path d="M-84 73.2L-33.8 102.2L-36.4 103.7L-86.6 74.7Z" fill="#9fb0c3"/><path d="M-16.5 112.2L21.6 134.2L19.1 135.7L-19.1 113.7Z" fill="#9fb0c3"/><path d="M-96.1 80.2L-53.7 104.7L-56.3 106.2L-98.7 81.7Z" fill="#9fb0c3"/><path d="M-28.6 119.2L21.6 148.2L19.1 149.7L-31.2 120.7Z" fill="#9fb0c3"/><path d="M-108.3 87.2L-73.6 107.2L-76.2 108.7L-110.8 88.7Z" fill="#9fb0c3"/><path d="M-40.7 126.2L-2.6 148.2L-5.2 149.7L-43.3 127.7Z" fill="#9fb0c3"/><g class="bob" style="--d:-0s"><path d="M-23.4 -42.5L11.3 -22.5L11.3 23.5L-23.4 3.5Z" fill="#326daf"/><path d="M15.6 -25L11.3 -22.5L11.3 23.5L15.6 21Z" fill="#275689"/><path d="M-19.1 -45L15.6 -25L11.3 -22.5L-23.4 -42.5Z" fill="#3b82d0"/><g transform="matrix(0.866 .5 0 1 -23.4 -42.5)"><text x="8" y="33" font-size="24" fill="#fff">學</text></g></g><g class="bob" style="--d:-0.9s"><path d="M30.3 -25.5L65 -5.5L65 40.5L30.3 20.5Z" fill="#1d9b8a"/><path d="M69.3 -8L65 -5.5L65 40.5L69.3 38Z" fill="#16796c"/><path d="M34.6 -28L69.3 -8L65 -5.5L30.3 -25.5Z" fill="#22b8a4"/><g transform="matrix(0.866 .5 0 1 30.3 -25.5)"><text x="8" y="33" font-size="24" fill="#fff">習</text></g></g><g class="bob" style="--d:-1.7s"><path d="M84 19.5L118.6 39.5L118.6 85.5L84 65.5Z" fill="#c85147"/><path d="M123 37L118.6 39.5L118.6 85.5L123 83Z" fill="#9d3f38"/><path d="M88.3 17L123 37L118.6 39.5L84 19.5Z" fill="#ee6055"/><g transform="matrix(0.866 .5 0 1 84 19.5)"><text x="8" y="33" font-size="24" fill="#fff">字</text></g></g></g><text x="200" y="358" text-anchor="middle" font-size="28" fill="#fff">Learn Chinese</text>
+</svg>

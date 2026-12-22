@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="382" viewBox="0 0 400 382" role="img" aria-label="Taiwan trade">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06122a"/><stop offset="1" stop-color="#12345c"/></linearGradient></defs>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;font-weight:700}
+.iso path:not(.line),.iso ellipse{stroke:#081120;stroke-width:.9;stroke-linejoin:round}
+.line{fill:none;stroke-linecap:round}
+.bob{animation:bob 2.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.hop{animation:hop 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+.blink{animation:blink 1.4s steps(2) infinite;animation-delay:var(--d,0s)}
+.spin{animation:spin 5s linear infinite;transform-box:fill-box;transform-origin:center}
+.hand{animation:spin var(--t) linear infinite;transform-origin:0 0}
+.slide{animation:slide var(--t,4s) ease-in-out infinite;animation-delay:var(--d,0s)}
+.arm{animation:arm 2.4s ease-in-out infinite alternate}
+.hoist{animation:hoist 3s ease-in-out infinite alternate}
+.drive{animation:drive 7s cubic-bezier(.5,0,.4,1) infinite}
+.drift{animation:drift 4s ease-in-out infinite;animation-delay:var(--d,0s)}
+.swing{animation:swing 1.5s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.layer{animation:layer 3s ease-in-out infinite alternate}
+.drop{animation:drop 3s cubic-bezier(.5,0,.8,.5) infinite}
+.grow{animation:grow 7s cubic-bezier(.3,1.3,.6,1) infinite;animation-delay:var(--d,0s);transform-box:fill-box;transform-origin:bottom}
+.draw{stroke-dasharray:1;animation:draw 7s ease-out infinite}
+.ring{animation:ring 7s ease-out infinite}
+.play{animation:play 6s linear infinite;transform-origin:16px 0}
+.flow{stroke-dasharray:6 8;animation:flow 1.4s linear infinite;animation-delay:var(--d,0s)}
+@keyframes bob{to{transform:translateY(-8px)}}
+@keyframes hop{30%{transform:translateY(-12px)}60%{transform:none}}
+@keyframes blink{50%{opacity:.2}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes slide{0%,10%{transform:none;opacity:1}75%,92%{transform:translate(var(--x),var(--y));opacity:1}100%{transform:translate(var(--x),var(--y));opacity:0}}
+@keyframes arm{from{transform:translate(-22px,-12px)}to{transform:translate(24px,14px)}}
+@keyframes hoist{from{transform:translateY(-14px)}to{transform:translateY(4px)}}
+@keyframes drive{0%,35%{transform:none}65%,85%{transform:translate(-38px,22px)}100%{transform:none}}
+@keyframes drift{50%{transform:translate(9px,5px)}}
+@keyframes swing{from{transform:translateY(var(--a))}to{transform:translateY(calc(var(--a)*-1))}}
+@keyframes layer{to{transform:translateY(var(--a))}}
+@keyframes drop{0%{transform:translateY(-34px);opacity:0}20%{opacity:1}60%,85%{transform:translateY(16px);opacity:1}100%{transform:translateY(16px);opacity:0}}
+@keyframes grow{0%{transform:scaleY(0)}10%,94%{transform:none}100%{transform:scaleY(0)}}
+@keyframes draw{0%,8%{stroke-dashoffset:1}35%,100%{stroke-dashoffset:0}}
+@keyframes ring{0%{stroke-dasharray:0 1}25%,100%{stroke-dasharray:.72 1}}
+@keyframes play{from{transform:scaleX(0)}}
+@keyframes flow{to{stroke-dashoffset:-28}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="400" height="382" rx="18" fill="url(#bg)"/>
+<g class="iso" transform="translate(200 92)"><path d="M-188.8 105L0 214L0 230L-188.8 121Z" fill="#253e58"/><path d="M188.8 105L0 214L0 230L188.8 121Z" fill="#1d3145"/><path d="M0 -4L188.8 105L0 214L-188.8 105Z" fill="#2c4a69"/><path d="M-77.1 61.5L61.5 141.5L61.5 149.5L-77.1 69.5Z" fill="#3e5166"/><path d="M84 128.5L61.5 141.5L61.5 149.5L84 136.5Z" fill="#313f50"/><path d="M-54.6 48.5L84 128.5L61.5 141.5L-77.1 61.5Z" fill="#4a6079"/><path d="M-64.1 -47L69.3 30L69.3 134L-64.1 57Z" fill="#c8cdd2"/><path d="M77.9 25L69.3 30L69.3 134L77.9 129Z" fill="#9da1a5"/><path d="M-55.4 -52L77.9 25L69.3 30L-64.1 -47Z" fill="#eef4fa"/><g transform="matrix(0.866 .5 0 1 -64.1 -47)"><rect x="7" y="7" width="140" height="90" rx="3" fill="#10243c"/><rect class="grow" style="--d:0s" x="15" y="64" width="8" height="22" fill="#3b82d0"/><rect class="grow" style="--d:0.1s" x="27" y="52" width="8" height="34" fill="#3b82d0"/><rect class="grow" style="--d:0.2s" x="39" y="58" width="8" height="28" fill="#3b82d0"/><rect class="grow" style="--d:0.4s" x="51" y="42" width="8" height="44" fill="#3b82d0"/><rect class="grow" style="--d:0.5s" x="63" y="48" width="8" height="38" fill="#3b82d0"/><rect class="grow" style="--d:0.6s" x="75" y="30" width="8" height="56" fill="#f5b335"/><circle cx="116" cy="38" r="17" fill="none" stroke="#28486b" stroke-width="8"/><circle class="ring" cx="116" cy="38" r="17" fill="none" stroke="#22b8a4" stroke-width="8" pathLength="1" stroke-dasharray=".72 1"/><rect class="blink" style="--d:-0s" x="98" y="66" width="38" height="4" fill="#8fb6dc"/><rect class="blink" style="--d:-0.4s" x="98" y="74" width="28" height="4" fill="#8fb6dc"/><rect class="blink" style="--d:-0.8s" x="98" y="82" width="33" height="4" fill="#8fb6dc"/></g><path d="M-24 157.5q1.1 -29.7 11 -29.7t11 29.7a11 6.1 0 0 1 -22 0z" fill="#f5b335"/><circle cx="-13" cy="121.2" r="8.8" fill="#ffc83b"/></g><text x="200" y="358" text-anchor="middle" font-size="28" fill="#fff">Taiwan trade</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="382" viewBox="0 0 400 382" role="img" aria-label="MRP control tower">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06122a"/><stop offset="1" stop-color="#12345c"/></linearGradient></defs>
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;font-weight:700}
+.iso path:not(.line),.iso ellipse{stroke:#081120;stroke-width:.9;stroke-linejoin:round}
+.line{fill:none;stroke-linecap:round}
+.bob{animation:bob 2.6s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.hop{animation:hop 1.8s ease-in-out infinite;animation-delay:var(--d,0s)}
+.blink{animation:blink 1.4s steps(2) infinite;animation-delay:var(--d,0s)}
+.spin{animation:spin 5s linear infinite;transform-box:fill-box;transform-origin:center}
+.hand{animation:spin var(--t) linear infinite;transform-origin:0 0}
+.slide{animation:slide var(--t,4s) ease-in-out infinite;animation-delay:var(--d,0s)}
+.arm{animation:arm 2.4s ease-in-out infinite alternate}
+.hoist{animation:hoist 3s ease-in-out infinite alternate}
+.drive{animation:drive 7s cubic-bezier(.5,0,.4,1) infinite}
+.drift{animation:drift 4s ease-in-out infinite;animation-delay:var(--d,0s)}
+.swing{animation:swing 1.5s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.layer{animation:layer 3s ease-in-out infinite alternate}
+.drop{animation:drop 3s cubic-bezier(.5,0,.8,.5) infinite}
+.grow{animation:grow 7s cubic-bezier(.3,1.3,.6,1) infinite;animation-delay:var(--d,0s);transform-box:fill-box;transform-origin:bottom}
+.draw{stroke-dasharray:1;animation:draw 7s ease-out infinite}
+.ring{animation:ring 7s ease-out infinite}
+.play{animation:play 6s linear infinite;transform-origin:16px 0}
+.flow{stroke-dasharray:6 8;animation:flow 1.4s linear infinite;animation-delay:var(--d,0s)}
+@keyframes bob{to{transform:translateY(-8px)}}
+@keyframes hop{30%{transform:translateY(-12px)}60%{transform:none}}
+@keyframes blink{50%{opacity:.2}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes slide{0%,10%{transform:none;opacity:1}75%,92%{transform:translate(var(--x),var(--y));opacity:1}100%{transform:translate(var(--x),var(--y));opacity:0}}
+@keyframes arm{from{transform:translate(-22px,-12px)}to{transform:translate(24px,14px)}}
+@keyframes hoist{from{transform:translateY(-14px)}to{transform:translateY(4px)}}
+@keyframes drive{0%,35%{transform:none}65%,85%{transform:translate(-38px,22px)}100%{transform:none}}
+@keyframes drift{50%{transform:translate(9px,5px)}}
+@keyframes swing{from{transform:translateY(var(--a))}to{transform:translateY(calc(var(--a)*-1))}}
+@keyframes layer{to{transform:translateY(var(--a))}}
+@keyframes drop{0%{transform:translateY(-34px);opacity:0}20%{opacity:1}60%,85%{transform:translateY(16px);opacity:1}100%{transform:translateY(16px);opacity:0}}
+@keyframes grow{0%{transform:scaleY(0)}10%,94%{transform:none}100%{transform:scaleY(0)}}
+@keyframes draw{0%,8%{stroke-dashoffset:1}35%,100%{stroke-dashoffset:0}}
+@keyframes ring{0%{stroke-dasharray:0 1}25%,100%{stroke-dasharray:.72 1}}
+@keyframes play{from{transform:scaleX(0)}}
+@keyframes flow{to{stroke-dashoffset:-28}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="400" height="382" rx="18" fill="url(#bg)"/>
+<g class="iso" transform="translate(200 92)"><path d="M-188.8 105L0 214L0 230L-188.8 121Z" fill="#253e58"/><path d="M188.8 105L0 214L0 230L188.8 121Z" fill="#1d3145"/><path d="M0 -4L188.8 105L0 214L-188.8 105Z" fill="#2c4a69"/><path d="M-69.3 -8L34.6 52L34.6 140L-69.3 80Z" fill="#326daf"/><path d="M103.9 12L34.6 52L34.6 140L103.9 100Z" fill="#275689"/><path d="M0 -48L103.9 12L34.6 52L-69.3 -8Z" fill="#3b82d0"/><path d="M-48.5 -15L34.6 33L34.6 40L-48.5 -8Z" fill="#3e5166"/><path d="M83.1 5L34.6 33L34.6 40L83.1 12Z" fill="#313f50"/><path d="M0 -43L83.1 5L34.6 33L-48.5 -15Z" fill="#4a6079"/><g transform="matrix(0.866 .5 0 1 -69.3 -8)"><rect x="10" y="10" width="62" height="40" rx="3" fill="#10243c"/><rect class="blink" style="--d:-0s" x="16" y="16" width="44" height="3" fill="#5eead4"/><rect class="blink" style="--d:-0.3s" x="16" y="22.4" width="30" height="3" fill="#5eead4"/><rect class="blink" style="--d:-0.5s" x="16" y="28.8" width="50" height="3" fill="#5eead4"/><rect class="blink" style="--d:-0.8s" x="16" y="35.2" width="22" height="3" fill="#5eead4"/><rect class="blink" style="--d:-1.1s" x="16" y="41.6" width="38" height="3" fill="#5eead4"/><g class="spin" fill="#f5b335"><circle cx="96" cy="32" r="13"/><rect x="93" y="14" width="6" height="36" transform="rotate(0 96 32)"/><rect x="93" y="14" width="6" height="36" transform="rotate(45 96 32)"/><rect x="93" y="14" width="6" height="36" transform="rotate(90 96 32)"/><rect x="93" y="14" width="6" height="36" transform="rotate(135 96 32)"/><circle cx="96" cy="32" r="5" fill="#10243c"/></g><text x="12" y="74" font-size="17" fill="#fff">MRP</text></g><path d="M-103.9 106L-52 136L-52 150L-103.9 120Z" fill="#3e5166"/><path d="M0 106L-52 136L-52 150L0 120Z" fill="#313f50"/><path d="M-52 76L0 106L-52 136L-103.9 106Z" fill="#4a6079"/><g class="slide" style="--x:-39.8px;--y:23px;--t:3s;--d:0s"><path d="M-45 80L-10.4 100L-34.6 114L-69.3 94Z" fill="#ffffff"/><path d="M-45 85L-20.8 99L-22.9 100.3L-47.2 86.3Z" fill="#9fb0c3"/><path d="M-51.1 88.5L-26.8 102.5L-29 103.8L-53.3 89.8Z" fill="#9fb0c3"/><path d="M-57.2 92L-32.9 106L-35.1 107.3L-59.3 93.3Z" fill="#9fb0c3"/></g></g><text x="200" y="358" text-anchor="middle" font-size="28" fill="#fff">MRP control tower</text>
+</svg>
